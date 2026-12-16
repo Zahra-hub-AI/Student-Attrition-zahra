@@ -1,0 +1,19 @@
+# Local inference app (streamlit_app.py)
+#
+# Pinned to the versions the models are (re)trained with — the newest
+# scikit-learn / numpy / pandas that ship prebuilt wheels for Python 3.14,
+# which is what the HF Space runs on. uv downloads wheels, so the build
+# finishes in ~1 minute (no "in the oven" source compiles).
+#
+# NOTE: these models must be trained under scikit-learn 1.10.0 — the
+# Colab notebook's first cell now pins these same versions, so just
+# re-run colab_training.ipynb top to bottom, re-download the zip,
+# and replace the models/ folder.
+streamlit>=1.28
+scikit-learn==1.10.0
+numpy==2.5.5
+pandas==3.1.2
+plotly>=5.15
+
+# Training script (train_and_save_models.py) - only needed if you train locally
+psutil
