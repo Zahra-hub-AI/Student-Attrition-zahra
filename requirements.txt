@@ -4,7 +4,7 @@
 # models/environment.pkl (or the Colab log) and pin scikit-learn to that
 # version, e.g.:  pip install scikit-learn==1.4.2
 streamlit>=1.28
-scikit-learn=1.6
+scikit-learn=1.6.1
 pandas>=2.0
 numpy>=1.24
 plotly>=5.15
