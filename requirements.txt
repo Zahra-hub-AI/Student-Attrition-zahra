@@ -1,12 +1,10 @@
 # Local inference app (streamlit_app.py)
-# IMPORTANT: pickled sklearn models only load with the EXACT scikit-learn
-# version that trained them. After downloading the models zip, check
-# models/environment.pkl (or the Colab log) and pin scikit-learn to that
-# version, e.g.:  pip install scikit-learn==1.4.2
+# Pinned to the exact versions the models were trained with (models/environment.pkl,
+# 2026-12-16 run). Pickled sklearn objects only load with the matching version.
 streamlit>=1.28
-scikit-learn=1.6.1
-pandas>=2.0
-numpy>=1.24
+scikit-learn==1.6.1
+numpy==2.4.6
+pandas==2.2.3
 plotly>=5.15
 
 # Training script (train_and_save_models.py) - only needed if you train locally
