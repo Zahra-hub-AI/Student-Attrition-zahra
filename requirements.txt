@@ -1,0 +1,28 @@
+# Local inference app (streamlit_app.py)
+#
+# Pinned to the EXACT versions the models were trained with
+# (models/environment.pkl, 2026-12-16 Colab run): scikit-learn 1.6.1,
+# numpy 2.4.6, pandas 2.2.3. Pickles load best on the matching version.
+#
+# All three packages ship prebuilt wheels for Python 3.13 AND 3.12
+# (verified on PyPI), so the Space build downloads instead of compiling.
+# Set the Space's Python in the repo's README.md YAML frontmatter:
+#
+#     ---
+#     ...
+#     python_version: "3.12"
+#     ---
+#
+# Use 3.12 or 3.13. Note: HF forum reports that requesting 3.13 can
+# silently fall back to 3.10, so 3.12 is the reliable choice — both
+# versions have wheels for every pinned package here.
+# (On Python 3.14 there are no wheels for these versions, so uv
+# compiles from source — that's the 10+ minute "in the oven" build.)
+streamlit>=1.28
+scikit-learn==1.6.1
+numpy==2.4.6
+pandas==2.2.3
+plotly>=5.15
+
+# Training script (train_and_save_models.py) - only needed if you train locally
+psutil
